@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Calendário - Santos FC</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <h1>Próximos Jogos</h1>
+
+    <table border="1" align="center" cellpadding="10">
+        <tr>
+            <th>Data</th>
+            <th>Adversário</th>
+            <th>Local</th>
+        </tr>
+        <tr>
+            <td>Sábado, 15 de novembro</td>
+            <td>Palmeiras</td>
+            <td>Vila Belmiro</td>
+        </tr>
+        <tr>
+            <td>Quarta-feira, 19 de novembro</td>
+            <td>Mirassol</td>
+            <td>Vila Belmiro</td>
+        </tr>
+        <tr>
+            <td>Segunda-feira, 24 de novembro</td>
+            <td>Internacional</td>
+            <td>Estádio Beira-Rio</td>
+        </tr>
+        <tr>
+            <td>Domingo, 30 de novembro</td>
+            <td>Sport</td>
+            <td>Vila Belmiro</td>
+        </tr>
+        <tr>
+            <td>Quarta-feira, 3 de dezembro</td>
+            <td>Juventude</td>
+            <td>Estádio Alfredo Jaconi</td>
+        </tr>
+    </table>
+
+    <a th:href="@{/}">Voltar</a>
+</body>
+</html>

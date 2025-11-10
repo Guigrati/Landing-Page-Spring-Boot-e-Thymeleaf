@@ -1,0 +1,107 @@
+body {
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: #000000;
+    margin-top: 20px;
+}
+
+p {
+    color: #222;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+a {
+    text-decoration: none;
+    color: #003366;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #0099ff;
+}
+
+img.logo {
+    width: 120px;
+    margin-top: 20px;
+}
+
+/* --- Jogadores --- */
+.jogador {
+    display: inline-block;
+    margin: 10px;
+    text-align: center;
+    vertical-align: top;
+    width: 120px;
+}
+
+.jogador img {
+    width: 80px;        /* 🔽 bem menor */
+    height: 80px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.jogador img:hover {
+    transform: scale(1.05);
+}
+
+.jogador p {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* --- Troféus --- */
+.trofeu {
+    display: inline-block;
+    margin: 10px;
+    text-align: center;
+    width: 120px;
+}
+
+.trofeu img {
+    width: 70px;        /* 🔽 menor */
+    height: 70px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    object-fit: contain;
+    margin-bottom: 8px;
+}
+
+.trofeu p {
+    font-size: 13px;
+}
+
+/* --- Tabela --- */
+table {
+    border-collapse: collapse;
+    margin: 0 auto;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+table th, table td {
+    padding: 8px 12px;
+}
+
+a {
+    display: inline-block;
+    margin-top: 15px;
+}

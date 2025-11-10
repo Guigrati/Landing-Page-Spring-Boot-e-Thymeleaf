@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Títulos - Santos FC</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <h1>Títulos do Santos FC</h1>
+
+    <div class="trofeu">
+        <img th:src="@{/img/trofeu_brasileiro.png}" alt="Brasileirão">
+        <p><strong>Campeonato Brasileiro</strong><br>8 títulos</p>
+    </div>
+
+    <div class="trofeu">
+        <img th:src="@{/img/trofeu_libertadores.png}" alt="Libertadores">
+        <p><strong>Copa Libertadores</strong><br>3 títulos</p>
+    </div>
+
+    <div class="trofeu">
+        <img th:src="@{/img/trofeu_mundial.png}" alt="Mundial de Clubes">
+        <p><strong>Mundial de Clubes</strong><br>2 títulos</p>
+    </div>
+
+    <div class="trofeu">
+        <img th:src="@{/img/trofeu_paulistao.png}" alt="Paulistão">
+        <p><strong>Campeonato Paulista</strong><br>22 títulos</p>
+    </div>
+
+    <a th:href="@{/}">Voltar</a>
+</body>
+</html>

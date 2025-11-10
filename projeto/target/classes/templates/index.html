@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Santos Futebol Clube</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <script th:src="@{/js/script.js}"></script>
+</head>
+<body>
+    <img th:src="@{/img/Santos_Logo.png}" alt="Santos FC" class="logo">
+    <h1>Bem-vindo ao Santos Futebol Clube!</h1>
+    <p>O maior time da terra 🌊⚽</p>
+
+    <nav>
+        <ul>
+            <li><a th:href="@{/elenco}">Elenco</a></li>
+            <li><a th:href="@{/titulos}">Títulos</a></li>
+            <li><a th:href="@{/calendario}">Calendário</a></li>
+        </ul>
+    </nav>
+
+    <button onclick="olaSantos()">Clique aqui</button>
+</body>
+</html>
